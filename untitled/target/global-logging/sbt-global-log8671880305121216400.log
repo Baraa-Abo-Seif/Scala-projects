@@ -1,0 +1,88 @@
+[debug] > Exec(early(addDefaultCommands), None, None)
+[debug] > Exec(addDefaultCommands, None, None)
+[debug] > Exec(early(initialize), None, None)
+[debug] > Exec(initialize, None, None)
+[debug] > Exec(boot, None, None)
+[debug] > Exec(writeSbtVersion, None, None)
+[debug] > Exec(reload, None, None)
+[debug] > Exec(sbtStashOnFailure, None, None)
+[debug] > Exec(onFailure loadFailed, None, None)
+[debug] > Exec(loadp, None, None)
+[info] welcome to sbt 1.9.7 (Oracle Corporation Java 1.8.0_202)
+[debug] Load.defaultLoad until apply took 94.5021ms
+[debug]           Load.loadUnit: plugins took 86.9857ms
+[debug]           Load.loadUnit: defsScala took 0.5449ms
+[debug] [Loading] Scanning directory C:\Users\DELL\IdeaProjects\untitled\project
+[debug] [Loading] Found non-root projects 
+[debug] [Loading] Done in C:\Users\DELL\IdeaProjects\untitled\project, returning: ()
+[debug] deducing auto plugins based on known facts Set(Atom(sbt.plugins.CorePlugin)) and clauses Clauses(Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.ScriptedPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.SbtPlugin),Set(Atom(sbt.ScriptedPlugin)))
+[debug] Clause(Atom(sbt.plugins.SemanticdbPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JUnitXmlReportPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.MiniDependencyTreePlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.plugins.IvyPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.SemanticdbPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.JUnitXmlReportPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.Giter8TemplatePlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.MiniDependencyTreePlugin))))
+[debug]   :: deduced result: Matched(sbt.plugins.CorePlugin,sbt.plugins.Giter8TemplatePlugin,sbt.plugins.IvyPlugin,sbt.plugins.JvmPlugin,sbt.plugins.MiniDependencyTreePlugin,sbt.plugins.JUnitXmlReportPlugin,sbt.plugins.SemanticdbPlugin)
+[debug] Plugins.deducer#function took 18.8664 ms
+[debug]               Load.resolveProject(untitled-build) took 55.5466ms
+[debug]             Load.loadTransitive: finalizeProject(Project(id untitled-build, base: C:\Users\DELL\IdeaProjects\untitled\project, plugins: List(<none>))) took 103.9509ms
+[debug] [Loading] Done in C:\Users\DELL\IdeaProjects\untitled\project, returning: (untitled-build)
+[debug]           Load.loadUnit: loadedProjectsRaw took 123.6227ms
+[debug]           Load.loadUnit: cleanEvalClasses took 0.3599ms
+[debug]         Load.loadUnit(file:/C:/Users/DELL/IdeaProjects/untitled/project/, ...) took 218.1811ms
+[debug]       Load.apply: load took 395.8983ms
+[debug]       Load.apply: resolveProjects took 7.564ms
+[debug]       Load.apply: finalTransforms took 98.7526ms
+[debug]       Load.apply: config.delegates took 9.7828ms
+[debug]       Load.apply: Def.make(settings)... took 405.061ms
+[debug]       Load.apply: structureIndex took 119.698ms
+[debug]       Load.apply: mkStreams took 1.7127ms
+[info] loading project definition from C:\Users\DELL\IdeaProjects\untitled\project
+[debug] Running task... Cancel: Signal, check cycles: false, forcegc: true
+[debug]     Load.loadUnit: plugins took 3630.4761ms
+[debug]     Load.loadUnit: defsScala took 0.0044ms
+[debug] [Loading] Scanning directory C:\Users\DELL\IdeaProjects\untitled
+[debug]       Load.loadUnit: mkEval took 10.7274ms
+[debug] [Loading] Found root project root w/ remaining 
+[debug] deducing auto plugins based on known facts Set(Atom(sbt.plugins.CorePlugin)) and clauses Clauses(Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.ScriptedPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.SbtPlugin),Set(Atom(sbt.ScriptedPlugin)))
+[debug] Clause(Atom(sbt.plugins.SemanticdbPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JUnitXmlReportPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.MiniDependencyTreePlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.plugins.IvyPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.SemanticdbPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.JUnitXmlReportPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.Giter8TemplatePlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.MiniDependencyTreePlugin))))
+[debug]   :: deduced result: Matched(sbt.plugins.CorePlugin,sbt.plugins.Giter8TemplatePlugin,sbt.plugins.IvyPlugin,sbt.plugins.JvmPlugin,sbt.plugins.MiniDependencyTreePlugin,sbt.plugins.JUnitXmlReportPlugin,sbt.plugins.SemanticdbPlugin)
+[debug] Plugins.deducer#function took 2.021 ms
+[info] loading settings for project root from build.sbt ...
+[debug]         Load.resolveProject(root) took 4.416ms
+[debug]       Load.loadTransitive: finalizeProject(Project(id root, base: C:\Users\DELL\IdeaProjects\untitled, plugins: List(<none>))) took 7.8168ms
+[debug] [Loading] Done in C:\Users\DELL\IdeaProjects\untitled, returning: (root)
+[debug]     Load.loadUnit: loadedProjectsRaw took 2934.8846ms
+[debug]     Load.loadUnit: cleanEvalClasses took 9.0744ms
+[debug]   Load.loadUnit(file:/C:/Users/DELL/IdeaProjects/untitled/, ...) took 6576.087ms
+[debug] Load.apply: load took 6596.7847ms
+[debug] Load.apply: resolveProjects took 0.2841ms
+[debug] Load.apply: finalTransforms took 19.5529ms
+[debug] Load.apply: config.delegates took 0.6039ms
+[debug] Load.apply: Def.make(settings)... took 142.2943ms
+[debug] Load.apply: structureIndex took 31.8141ms
+[debug] Load.apply: mkStreams took 0.0126ms
+[info] set current project to untitled (in build file:/C:/Users/DELL/IdeaProjects/untitled/)
+[debug] > Exec(sbtPopOnFailure, None, None)
+[debug] > Exec(resumeFromFailure, None, None)
+[debug] > Exec(notifyUsersAboutShell, None, None)
+[debug] > Exec(iflast shell, None, None)
+[debug] > Exec(shell, None, None)
+[info] sbt server started at local:sbt-server-8908692f522e3a0a8dff
+[debug] Writing bsp connection file
+[info] started sbt server
